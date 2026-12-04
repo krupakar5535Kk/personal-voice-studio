@@ -1,0 +1,66 @@
+# Python & Virtual Environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Node.js / Next.js / Vercel
+node_modules/
+frontend/node_modules/
+frontend/.next/
+.next/
+frontend/out/
+out/
+.vercel/
+**/.vercel/
+*.tsbuildinfo
+
+# Environment Variables, Secrets & Certificates
+.env
+.env.*
+!.env.example
+!frontend/.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.keychain
+*.keychain-db
+
+# Supabase CLI Temporary & Linked Local State
+supabase/.temp/
+
+# Private Voice Data, Inputs, Outputs, Databases & Logs
+data/
+inputs/
+outputs/
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+*.log
+
+# Private Audio, Generated Media & Subtitles Anywhere in Tree
+*.wav
+*.mp3
+*.mp4
+*.m4a
+*.flac
+*.ogg
+*.aac
+*.opus
+*.srt
+
+# Model Checkpoints & Large Binary Weights
+src/SPRING_F5/checkpoints/
+*.pt
+*.pth
+*.safetensors
+*.bin
+*.ckpt
+*.onnx
+
+# macOS OS Metadata
+.DS_Store

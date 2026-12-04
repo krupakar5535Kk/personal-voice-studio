@@ -1,0 +1,7 @@
+# Personal Voice Studio — Approved Stage 8 Backend & Test Dependencies
+# Kept separate from requirements.txt (Phase 0.2 ML inference manifest)
+fastapi==0.162.5
+uvicorn==0.54.0
+python-multipart==0.0.32
+pytest==9.2.0
+httpx==0.29.0

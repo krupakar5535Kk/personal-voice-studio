@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>Label</key>
+  <string>com.pvs.cloud-worker</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>/PATH/TO/PERSONAL-VOICE-STUDIO/.venv/bin/python</string>
+    <string>-m</string>
+    <string>backend.app.cloud_worker</string>
+    <string>--poll-interval</string>
+    <string>2.0</string>
+  </array>
+  <key>WorkingDirectory</key>
+  <string>/PATH/TO/PERSONAL-VOICE-STUDIO</string>
+  <key>ProcessType</key>
+  <string>Interactive</string>
+  <key>LowPriorityIO</key>
+  <false/>
+  <key>LowPriorityBackgroundIO</key>
+  <false/>
+  <key>EnvironmentVariables</key>
+  <dict>
+    <key>PATH</key>
+    <string>/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin</string>
+    <key>PVS_SUPABASE_URL</key>
+    <string>https://YOUR_PROJECT_REF.supabase.co</string>
+    <key>PVS_EXPECTED_PROJECT_REF</key>
+    <string>YOUR_PROJECT_REF</string>
+    <key>PYTHONUNBUFFERED</key>
+    <string>1</string>
+    <key>OMP_NUM_THREADS</key>
+    <string>6</string>
+    <key>OMP_WAIT_POLICY</key>
+    <string>PASSIVE</string>
+  </dict>
+  <key>RunAtLoad</key>
+  <true/>
+  <key>KeepAlive</key>
+  <dict>
+    <key>SuccessfulExit</key>
+    <false/>
+  </dict>
+  <key>ThrottleInterval</key>
+  <integer>15</integer>
+  <key>StandardOutPath</key>
+  <string>/PATH/TO/PERSONAL-VOICE-STUDIO/data/logs/cloud_worker_stdout.log</string>
+  <key>StandardErrorPath</key>
+  <string>/PATH/TO/PERSONAL-VOICE-STUDIO/data/logs/cloud_worker_stderr.log</string>
+</dict>
+</plist>

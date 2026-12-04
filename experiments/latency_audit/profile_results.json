@@ -1,0 +1,278 @@
+[
+  {
+    "tag": "t6_default",
+    "torch_threads": 6,
+    "preprocess_cold_s": 0.105,
+    "synth_wall_s": 114.174,
+    "total_wall_s": 114.28,
+    "audio_dur_s": 3.509,
+    "utime_s": 646.715,
+    "stime_s": 22.845,
+    "effective_cores": 5.86,
+    "avg_python_cpu_pct": 577.1,
+    "avg_chrome_cpu_pct": 5.2,
+    "avg_antigravity_cpu_pct": 85.7,
+    "thermal_before": 60,
+    "thermal_avg": 72.2,
+    "thermal_after": 91,
+    "peak_rss_mb": 2800.0,
+    "samples": [
+      {
+        "thermal_level": 60,
+        "python_cpu_pct": 420.3,
+        "chrome_cpu_pct": 2.9,
+        "chrome_rss_mb": 4052.4,
+        "antigravity_cpu_pct": 107.2,
+        "other_cpu_pct": 11.0,
+        "vm_summary": "Pages free:                                     4602. Pageouts:                                     197894. Swapouts:                                   17596142."
+      },
+      {
+        "thermal_level": 61,
+        "python_cpu_pct": 594.5,
+        "chrome_cpu_pct": 3.6,
+        "chrome_rss_mb": 3892.5,
+        "antigravity_cpu_pct": 64.6,
+        "other_cpu_pct": 22.5,
+        "vm_summary": "Pages free:                                     6610. Pageouts:                                     197898. Swapouts:                                   17596142."
+      },
+      {
+        "thermal_level": 62,
+        "python_cpu_pct": 587.2,
+        "chrome_cpu_pct": 10.3,
+        "chrome_rss_mb": 3839.8,
+        "antigravity_cpu_pct": 138.6,
+        "other_cpu_pct": 24.7,
+        "vm_summary": "Pages free:                                    15166. Pageouts:                                     197899. Swapouts:                                   17596142."
+      },
+      {
+        "thermal_level": 64,
+        "python_cpu_pct": 596.0,
+        "chrome_cpu_pct": 3.7,
+        "chrome_rss_mb": 3817.7,
+        "antigravity_cpu_pct": 54.2,
+        "other_cpu_pct": 7.5,
+        "vm_summary": "Pages free:                                    21770. Pageouts:                                     197899. Swapouts:                                   17596142."
+      },
+      {
+        "thermal_level": 66,
+        "python_cpu_pct": 573.5,
+        "chrome_cpu_pct": 5.1,
+        "chrome_rss_mb": 3910.0,
+        "antigravity_cpu_pct": 113.2,
+        "other_cpu_pct": 91.7,
+        "vm_summary": "Pages free:                                     6561. Pageouts:                                     197994. Swapouts:                                   17596142."
+      },
+      {
+        "thermal_level": 69,
+        "python_cpu_pct": 585.9,
+        "chrome_cpu_pct": 8.2,
+        "chrome_rss_mb": 3914.9,
+        "antigravity_cpu_pct": 103.9,
+        "other_cpu_pct": 40.5,
+        "vm_summary": "Pages free:                                     7002. Pageouts:                                     198283. Swapouts:                                   17596142."
+      },
+      {
+        "thermal_level": 72,
+        "python_cpu_pct": 593.6,
+        "chrome_cpu_pct": 4.5,
+        "chrome_rss_mb": 3918.1,
+        "antigravity_cpu_pct": 61.9,
+        "other_cpu_pct": 12.1,
+        "vm_summary": "Pages free:                                     6068. Pageouts:                                     198412. Swapouts:                                   17596142."
+      },
+      {
+        "thermal_level": 75,
+        "python_cpu_pct": 590.0,
+        "chrome_cpu_pct": 4.9,
+        "chrome_rss_mb": 3911.2,
+        "antigravity_cpu_pct": 108.2,
+        "other_cpu_pct": 28.9,
+        "vm_summary": "Pages free:                                     6544. Pageouts:                                     198412. Swapouts:                                   17596142."
+      },
+      {
+        "thermal_level": 79,
+        "python_cpu_pct": 594.2,
+        "chrome_cpu_pct": 5.3,
+        "chrome_rss_mb": 3905.7,
+        "antigravity_cpu_pct": 66.4,
+        "other_cpu_pct": 16.1,
+        "vm_summary": "Pages free:                                     6738. Pageouts:                                     198425. Swapouts:                                   17596142."
+      },
+      {
+        "thermal_level": 83,
+        "python_cpu_pct": 600.0,
+        "chrome_cpu_pct": 3.4,
+        "chrome_rss_mb": 3915.0,
+        "antigravity_cpu_pct": 62.8,
+        "other_cpu_pct": 14.4,
+        "vm_summary": "Pages free:                                     5329. Pageouts:                                     198429. Swapouts:                                   17596142."
+      },
+      {
+        "thermal_level": 86,
+        "python_cpu_pct": 591.2,
+        "chrome_cpu_pct": 5.6,
+        "chrome_rss_mb": 3920.7,
+        "antigravity_cpu_pct": 88.7,
+        "other_cpu_pct": 20.5,
+        "vm_summary": "Pages free:                                     7621. Pageouts:                                     198478. Swapouts:                                   17596142."
+      },
+      {
+        "thermal_level": 90,
+        "python_cpu_pct": 598.4,
+        "chrome_cpu_pct": 5.1,
+        "chrome_rss_mb": 3945.2,
+        "antigravity_cpu_pct": 59.0,
+        "other_cpu_pct": 34.6,
+        "vm_summary": "Pages free:                                     7117. Pageouts:                                     198491. Swapouts:                                   17596142."
+      }
+    ],
+    "init_s": 11.144
+  },
+  {
+    "tag": "t4_reduced_contention",
+    "torch_threads": 4,
+    "preprocess_cold_s": 0.074,
+    "synth_wall_s": 140.089,
+    "total_wall_s": 140.164,
+    "audio_dur_s": 3.509,
+    "utime_s": 514.495,
+    "stime_s": 22.216,
+    "effective_cores": 3.83,
+    "avg_python_cpu_pct": 383.0,
+    "avg_chrome_cpu_pct": 26.0,
+    "avg_antigravity_cpu_pct": 82.7,
+    "thermal_before": 91,
+    "thermal_avg": 98.8,
+    "thermal_after": 100,
+    "peak_rss_mb": 2800.0,
+    "samples": [
+      {
+        "thermal_level": 91,
+        "python_cpu_pct": 360.2,
+        "chrome_cpu_pct": 3.0,
+        "chrome_rss_mb": 3945.5,
+        "antigravity_cpu_pct": 58.0,
+        "other_cpu_pct": 12.8,
+        "vm_summary": "Pages free:                                    39440. Pageouts:                                     198491. Swapouts:                                   17596142."
+      },
+      {
+        "thermal_level": 94,
+        "python_cpu_pct": 399.1,
+        "chrome_cpu_pct": 4.7,
+        "chrome_rss_mb": 3947.4,
+        "antigravity_cpu_pct": 115.8,
+        "other_cpu_pct": 21.4,
+        "vm_summary": "Pages free:                                     6331. Pageouts:                                     198574. Swapouts:                                   17596142."
+      },
+      {
+        "thermal_level": 98,
+        "python_cpu_pct": 400.9,
+        "chrome_cpu_pct": 5.1,
+        "chrome_rss_mb": 3950.0,
+        "antigravity_cpu_pct": 62.7,
+        "other_cpu_pct": 13.9,
+        "vm_summary": "Pages free:                                     5304. Pageouts:                                     198599. Swapouts:                                   17596142."
+      },
+      {
+        "thermal_level": 100,
+        "python_cpu_pct": 339.2,
+        "chrome_cpu_pct": 12.2,
+        "chrome_rss_mb": 3879.5,
+        "antigravity_cpu_pct": 144.7,
+        "other_cpu_pct": 13.4,
+        "vm_summary": "Pages free:                                    19836. Pageouts:                                     198599. Swapouts:                                   17596142."
+      },
+      {
+        "thermal_level": 100,
+        "python_cpu_pct": 397.7,
+        "chrome_cpu_pct": 4.0,
+        "chrome_rss_mb": 3881.2,
+        "antigravity_cpu_pct": 121.4,
+        "other_cpu_pct": 14.4,
+        "vm_summary": "Pages free:                                    16369. Pageouts:                                     198599. Swapouts:                                   17596142."
+      },
+      {
+        "thermal_level": 100,
+        "python_cpu_pct": 398.9,
+        "chrome_cpu_pct": 3.2,
+        "chrome_rss_mb": 3969.2,
+        "antigravity_cpu_pct": 45.0,
+        "other_cpu_pct": 15.9,
+        "vm_summary": "Pages free:                                     6676. Pageouts:                                     198808. Swapouts:                                   17596142."
+      },
+      {
+        "thermal_level": 100,
+        "python_cpu_pct": 382.3,
+        "chrome_cpu_pct": 3.7,
+        "chrome_rss_mb": 3969.0,
+        "antigravity_cpu_pct": 67.9,
+        "other_cpu_pct": 178.3,
+        "vm_summary": "Pages free:                                     6435. Pageouts:                                     198883. Swapouts:                                   17596142."
+      },
+      {
+        "thermal_level": 100,
+        "python_cpu_pct": 382.4,
+        "chrome_cpu_pct": 14.9,
+        "chrome_rss_mb": 3599.3,
+        "antigravity_cpu_pct": 105.2,
+        "other_cpu_pct": 132.8,
+        "vm_summary": "Pages free:                                    13684. Pageouts:                                     199047. Swapouts:                                   17596142."
+      },
+      {
+        "thermal_level": 100,
+        "python_cpu_pct": 394.8,
+        "chrome_cpu_pct": 67.2,
+        "chrome_rss_mb": 3529.7,
+        "antigravity_cpu_pct": 44.6,
+        "other_cpu_pct": 75.3,
+        "vm_summary": "Pages free:                                    12312. Pageouts:                                     199047. Swapouts:                                   17596142."
+      },
+      {
+        "thermal_level": 100,
+        "python_cpu_pct": 386.9,
+        "chrome_cpu_pct": 23.6,
+        "chrome_rss_mb": 3488.7,
+        "antigravity_cpu_pct": 85.3,
+        "other_cpu_pct": 65.1,
+        "vm_summary": "Pages free:                                    15804. Pageouts:                                     199148. Swapouts:                                   17596142."
+      },
+      {
+        "thermal_level": 100,
+        "python_cpu_pct": 366.8,
+        "chrome_cpu_pct": 100.8,
+        "chrome_rss_mb": 3571.7,
+        "antigravity_cpu_pct": 75.1,
+        "other_cpu_pct": 57.3,
+        "vm_summary": "Pages free:                                    14139. Pageouts:                                     199148. Swapouts:                                   17596142."
+      },
+      {
+        "thermal_level": 100,
+        "python_cpu_pct": 395.2,
+        "chrome_cpu_pct": 32.7,
+        "chrome_rss_mb": 3569.5,
+        "antigravity_cpu_pct": 53.2,
+        "other_cpu_pct": 25.3,
+        "vm_summary": "Pages free:                                     9086. Pageouts:                                     199150. Swapouts:                                   17596142."
+      },
+      {
+        "thermal_level": 100,
+        "python_cpu_pct": 368.6,
+        "chrome_cpu_pct": 52.4,
+        "chrome_rss_mb": 3562.8,
+        "antigravity_cpu_pct": 115.2,
+        "other_cpu_pct": 47.4,
+        "vm_summary": "Pages free:                                    13543. Pageouts:                                     199301. Swapouts:                                   17596142."
+      },
+      {
+        "thermal_level": 100,
+        "python_cpu_pct": 388.3,
+        "chrome_cpu_pct": 36.0,
+        "chrome_rss_mb": 3554.4,
+        "antigravity_cpu_pct": 64.1,
+        "other_cpu_pct": 62.4,
+        "vm_summary": "Pages free:                                    52186. Pageouts:                                     199301. Swapouts:                                   17596142."
+      }
+    ],
+    "init_s": 11.144
+  }
+]
